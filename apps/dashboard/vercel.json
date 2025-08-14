@@ -4,5 +4,6 @@
   "github": {
     "enabled": false
   },
-  "regions": ["fra1"]
+  "regions": ["fra1"],
+  "installCommand": "cd ../.. && bun install --frozen-lockfile"
 }

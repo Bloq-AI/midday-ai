@@ -1,5 +1,7 @@
 import { fetchStats } from "@/lib/fetch-stats";
 
+export const dynamic = "force-dynamic";
+
 export async function UsersChart() {
   const { users } = await fetchStats();
 

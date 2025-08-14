@@ -1,5 +1,7 @@
 import type { Database } from "@midday/supabase/types";
 import { createServerClient } from "@supabase/ssr";
+
+export const dynamic = "force-dynamic";
 import Link from "next/link";
 
 const currency = "USD";
